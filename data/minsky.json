@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T10:21:55Z",
+ "fetched_at": "2026-12-23T19:08:02Z",
  "stale": false,
  "framework": {
   "name": "GHSS business R-zone (Greenwood–Hanson–Shleifer–Sørensen 2022) / Deutsche Bank 2025-11",
@@ -17,7 +17,7 @@
  },
  "scale": {
   "gdp_asof": "2026-07-01",
-  "gdp_busd": 33056.2,
+  "gdp_busd": 33067.8,
   "nonfin_business_debt_asof": "2026-07-01",
   "nonfin_business_debt_busd": 23887.2
  },
