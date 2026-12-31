@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T17:21:06Z",
+ "fetched_at": "2026-12-31T23:44:23Z",
  "stale": false,
  "framework": {
   "name": "GHSS business R-zone (Greenwood–Hanson–Shleifer–Sørensen 2022) / Deutsche Bank 2025-11",
@@ -45,20 +45,20 @@
     {
      "series": "TOTCI",
      "series_label": "Commercial and industrial loans, all commercial banks (H.8, weekly, SA)",
-     "asof": "2026-12-16",
-     "value_busd": 3047.3,
-     "start_date": "2023-12-13",
-     "start_busd": 2768.8,
-     "chg_3y_pct": 10.1
+     "asof": "2026-12-23",
+     "value_busd": 3066.2,
+     "start_date": "2023-12-20",
+     "start_busd": 2762.1,
+     "chg_3y_pct": 11.0
     },
     {
      "series": "CREACBW027SBOG",
      "series_label": "Commercial real estate loans, all commercial banks (H.8, weekly, SA)",
-     "asof": "2026-12-16",
-     "value_busd": 3176.7,
-     "start_date": "2023-12-13",
-     "start_busd": 2961.2,
-     "chg_3y_pct": 7.3
+     "asof": "2026-12-23",
+     "value_busd": 3182.3,
+     "start_date": "2023-12-20",
+     "start_busd": 2964.1,
+     "chg_3y_pct": 7.4
     }
    ],
    "gdp_asof": "2026-07-01",
@@ -1625,17 +1625,19 @@
  "equity": {
   "series": "SP500 / CPIAUCSL (+Yahoo ^GSPC monthly before 2017-01-03)",
   "series_label": "S&P 500 deflated by CPI, 3-year real change (%)",
-  "yahoo_patched_days": [],
-  "date": "2026-12-30",
+  "yahoo_patched_days": [
+   "2026-12-31"
+  ],
+  "date": "2026-12-31",
   "sp_start": 4769.83,
-  "sp_end": 7331.44,
+  "sp_end": 7265.61,
   "sp_start_date": "2023-12-29",
-  "sp_end_date": "2026-12-30",
-  "nominal_pct": 53.7,
+  "sp_end_date": "2026-12-31",
+  "nominal_pct": 52.3,
   "cpi_pct": 9.2,
   "cpi_start_date": "2023-12-01",
   "cpi_end_date": "2026-11-01",
-  "real_pct": 40.7,
+  "real_pct": 39.5,
   "threshold": 26.0,
   "in_red": true,
   "history": [
