@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T23:48:27Z",
+ "fetched_at": "2026-12-31T06:43:19Z",
  "stale": false,
  "framework": {
   "name": "GHSS business R-zone (Greenwood–Hanson–Shleifer–Sørensen 2022) / Deutsche Bank 2025-11",
@@ -1623,11 +1623,9 @@
   ]
  },
  "equity": {
-  "series": "SP500 / CPIAUCSL (+Yahoo ^GSPC monthly before 2016-12-30)",
+  "series": "SP500 / CPIAUCSL (+Yahoo ^GSPC monthly before 2017-01-03)",
   "series_label": "S&P 500 deflated by CPI, 3-year real change (%)",
-  "yahoo_patched_days": [
-   "2026-12-30"
-  ],
+  "yahoo_patched_days": [],
   "date": "2026-12-30",
   "sp_start": 4769.83,
   "sp_end": 7331.44,
@@ -3026,7 +3024,7 @@
     "sp_start": 1848.36,
     "sp_end": 2238.83,
     "sp_start_date": "2013-12-EOM",
-    "sp_end_date": "2016-12-30",
+    "sp_end_date": "2016-12-EOM",
     "nominal_pct": 21.1,
     "cpi_pct": 3.4,
     "cpi_start_date": "2013-12-01",
@@ -3169,7 +3167,7 @@
     "date": "2019-12-31",
     "sp_start": 2238.83,
     "sp_end": 3230.78,
-    "sp_start_date": "2016-12-30",
+    "sp_start_date": "2016-12-EOM",
     "sp_end_date": "2019-12-31",
     "nominal_pct": 44.3,
     "cpi_pct": 6.6,
